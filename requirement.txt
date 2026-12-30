@@ -1,0 +1,3 @@
+fastapi
+pyTelegramBotAPI
+psycopg2-binary
