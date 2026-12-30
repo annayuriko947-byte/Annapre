@@ -1,3 +1,0 @@
-fastapi
-pyTelegramBotAPI
-pg8000
